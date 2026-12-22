@@ -7,12 +7,12 @@ requires-python = ">=3.14"
 dependencies = [
     "alembic>=1.20.1",
     "asyncpg>=0.32.0",
-    "fastapi>=0.162.2",
+    "fastapi>=0.168.3",
     "httptools>=0.9.0",
-    "pydantic-settings>=2.16.2",
-    "sqlalchemy[asyncio]>=2.1.8",
-    "uvicorn>=0.54.0",
-    "uvloop>=0.23.0 ; sys_platform != 'win32'",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uvicorn>=0.58.0",
+    "uvloop>=0.24.0 ; sys_platform != 'win32'",
 ]
 
 [tool.uv]
@@ -20,11 +20,11 @@ package = false
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28.1",
-    "mypy>=2.4.1",
+    "httpx>=0.29.0",
+    "mypy>=2.5.0",
     "pytest>=9.2.0",
-    "pytest-asyncio>=1.4.1.post1",
-    "ruff>=0.17.4",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
     "testcontainers>=4.15.0",
 ]
 
